@@ -51,12 +51,3 @@ I'm a Computer Science student at **KL University** and a developer at **[@Orbin
 ### 🎓 Education
 
 - **B.Tech in Computer Science & Engineering** — **KL University**
-
----
-
-### 📊 GitHub Stats
-
-<div align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=krishna-medapati&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Krishna's GitHub stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=krishna-medapati&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Top Languages" height="165" />
-</div>
