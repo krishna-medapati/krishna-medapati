@@ -38,11 +38,10 @@
 |:---:|:---:|:---:|:---:|:---:|
 | **198+** in the last year | **56** | **9** across 7 repos | **2025** completed | **AWS CCP** certified |
 
-<img src="https://github-readme-stats.vercel.app/api?username=krishna-medapati&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&icon_color=38bdf8" height="165" alt="GitHub stats" />
+<img src="https://github-readme-stats-sigma-five.vercel.app/api?username=krishna-medapati&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&icon_color=38bdf8" height="165" alt="GitHub stats" />
 <img src="https://streak-stats.demolab.com?user=krishna-medapati&theme=tokyonight&hide_border=true&background=0d1117&ring=38bdf8&fire=38bdf8&currStreakLabel=38bdf8" height="165" alt="Contribution streak" />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=krishna-medapati&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8" height="165" alt="Top languages" />
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=krishna-medapati&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=38bdf8&line=38bdf8&point=ffffff" height="165" alt="Activity graph" />
+<img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=krishna-medapati&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8" height="165" alt="Top languages" />
 
 </div>
 
