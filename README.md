@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Krishna%20Medapati&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Backend%20%26%20Full-Stack%20Developer%20%7C%20Java%20%C2%B7%20Spring%20Boot%20%C2%B7%20TypeScript%20%C2%B7%20AWS&descAlignY=58&descSize=17" width="100%" />
+<img src="assets/banner.svg" width="100%" alt="Krishna Medapati banner" />
 
 <a href="https://github.com/krishna-medapati">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=900&color=38BDF8&center=true&vCenter=true&width=640&lines=Building+Orbinit+%E2%80%94+interactive+CS+%26+3D+labs;Java+%2B+Spring+Boot+backends+that+scale;Open-source+contributor+%C2%B7+Hacktoberfest+2025;Learning+Rust+%2B+system+design%2C+one+commit+at+a+time" alt="Typing SVG" />
@@ -38,10 +38,10 @@
 |:---:|:---:|:---:|:---:|:---:|
 | **198+** in the last year | **56** | **9** across 7 repos | **2025** completed | **AWS CCP** certified |
 
-<img src="https://github-readme-stats-sigma-five.vercel.app/api?username=krishna-medapati&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&icon_color=38bdf8" height="165" alt="GitHub stats" />
+<img src="assets/stats.svg" height="165" alt="GitHub stats" />
 <img src="https://streak-stats.demolab.com?user=krishna-medapati&theme=tokyonight&hide_border=true&background=0d1117&ring=38bdf8&fire=38bdf8&currStreakLabel=38bdf8" height="165" alt="Contribution streak" />
 
-<img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=krishna-medapati&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8" height="165" alt="Top languages" />
+<img src="assets/top-langs.svg" height="165" alt="Top languages" />
 
 </div>
 
