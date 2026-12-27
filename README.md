@@ -1,6 +1,10 @@
 <div align="center">
 
-<img src="assets/banner.svg" width="100%" alt="Krishna Medapati banner" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg" />
+  <img src="assets/banner.svg" width="100%" alt="Krishna Medapati banner" />
+</picture>
 
 <a href="https://github.com/krishna-medapati">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=900&color=38BDF8&center=true&vCenter=true&width=640&lines=Building+Orbinit+%E2%80%94+interactive+CS+%26+3D+labs;Java+%2B+Spring+Boot+backends+that+scale;Open-source+contributor+%C2%B7+Hacktoberfest+2025;Learning+Rust+%2B+system+design%2C+one+commit+at+a+time" alt="Typing SVG" />
@@ -14,6 +18,11 @@
 </p>
 
 > *"Ship small, ship often — consistency compounds."*
+
+<p>
+  <a href="https://github.com/krishna-medapati?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE_MY_PROJECTS-2c5364?style=for-the-badge&logo=github&logoColor=white" alt="Explore my projects" /></a>
+  <a href="https://www.linkedin.com/in/krishna-medapati/"><img src="https://img.shields.io/badge/OPEN_TO_INTERNSHIPS-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Open to internships" /></a>
+</p>
 
 </div>
 
@@ -108,6 +117,14 @@
 
 Contributions merged into projects including **Open WebUI** and **TheAlgorithms/Java**, plus 5 more repositories.
 Achievements: **Pull Shark** 🦈 · **Quickdraw** ⚡
+
+---
+
+---
+
+## ❤️ Support My Work
+
+If you find my projects useful or interesting, consider giving them a ⭐ — it motivates me to build more!
 
 ---
 

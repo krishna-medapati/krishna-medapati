@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#e0f2fe"/><stop offset=".5" stop-color="#bae6fd"/><stop offset="1" stop-color="#7dd3fc"/>
+</linearGradient></defs>
+<rect width="1200" height="260" fill="url(#g)"/>
+<circle cx="1050" cy="40" r="140" fill="#0284c7" opacity="0.12"/>
+<circle cx="120" cy="240" r="110" fill="#0284c7" opacity="0.10"/>
+<text x="600" y="118" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="58" font-weight="700" fill="#0c4a6e">Krishna Medapati</text>
+<text x="600" y="168" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="23" fill="#075985">Backend &amp; Full-Stack Developer | Java · Spring Boot · TypeScript · AWS</text>
+<text x="600" y="208" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="18" fill="#0369a1">Building Orbinit — interactive CS courses &amp; 3D labs</text>
+</svg>
